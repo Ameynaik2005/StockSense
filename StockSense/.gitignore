@@ -1,0 +1,8 @@
+bin/
+out/
+*.class
+inventory.csv
+inventory.csv.tmp
+inventory_report.txt
+activity.log
+.settings/
